@@ -563,3 +563,49 @@ button, input, select {
   margin: 10px 0;
   line-height: 1.6;
 }
+
+.auth-toggle {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #176c53;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-toggle:hover {
+  text-decoration: underline;
+}
+
+.form-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.form-card a {
+  color: #176c53;
+  font-size: 14px;
+}
+
+.auth-toggle {
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #176c53;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-toggle:hover {
+  text-decoration: underline;
+}
+
+.form-card button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.form-card a {
+  color: #176c53;
+  font-size: 14px;
+}
